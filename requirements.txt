@@ -10,3 +10,4 @@ jupyter>=1.0
 # flower>=1.6     # federated learning framework; aggregation is implemented
 #                 # manually in numpy instead (Krum / trimmed mean / median)
 # opacus>=1.4     # DP-SGD; not used here
+flask>=3.0
