@@ -9,3 +9,5 @@ venv/
 models/
 checkpoints/
 .DS_Store
+
+.vercel

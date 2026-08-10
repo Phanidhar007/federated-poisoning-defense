@@ -2,6 +2,12 @@
 
 Simulate poisoning attacks (label-flip and backdoor) against a federated model and measure how **Byzantine-robust aggregation** (Krum, trimmed mean, median) recovers the global model versus plain FedAvg.
 
+## 🌐 Live demo
+
+**https://federated-poisoning-defense.vercel.app** — live results dashboard: real metrics from `results/metrics.md` plus charts from `results/figures/` (AI Shield dark theme, no model executed server-side).
+
+Interactive **local** demo (Streamlit): `streamlit run demo/app.py` — see [demo/README.md](demo/README.md).
+
 ## Threat Model
 
 **What we defend against:** In federated learning, the server aggregates model updates from many clients it cannot fully trust. A malicious fraction of clients can submit poisoned gradient updates:
